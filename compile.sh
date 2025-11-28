@@ -10,5 +10,5 @@ mkdir build
 
 # build exec for python
 
-cmake -B build ./ -DPYTHON=true -DCMAKE_BUILD_TYPE=Release
+cmake -B build ./ -DPYTHON=false -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=1
 make -C build -j
